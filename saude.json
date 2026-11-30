@@ -1,0 +1,71 @@
+{
+ "generatedAt": "2026-11-30T01:32:43.824Z",
+ "cycleMs": 12200,
+ "sources": [
+  {
+   "source": "samsung",
+   "status": "ok",
+   "lastRunAt": "2026-11-30T01:27:43.394Z",
+   "lastOkAt": "2026-11-30T01:27:43.394Z",
+   "durationMs": 8808,
+   "items": 111,
+   "matched": 14,
+   "consecutiveFailures": 0
+  },
+  {
+   "source": "kabum",
+   "status": "ok",
+   "lastRunAt": "2026-11-30T01:32:43.824Z",
+   "lastOkAt": "2026-11-30T01:32:43.824Z",
+   "durationMs": 9799,
+   "items": 470,
+   "matched": 23,
+   "consecutiveFailures": 0
+  },
+  {
+   "source": "amazon",
+   "status": "degradado",
+   "lastRunAt": "2026-11-30T01:17:41.647Z",
+   "lastOkAt": "2026-11-30T01:17:41.647Z",
+   "durationMs": 26220,
+   "items": 48,
+   "matched": 6,
+   "error": "galaxy watch ultra: www.amazon.com.br respondeu 503 | galaxy watch8: www.amazon.com.br respondeu 503 | galaxy watch7: www.amazon.com.br respondeu 503",
+   "consecutiveFailures": 0
+  },
+  {
+   "source": "zoom",
+   "status": "ok",
+   "lastRunAt": "2026-11-30T01:27:43.394Z",
+   "lastOkAt": "2026-11-30T01:27:43.394Z",
+   "durationMs": 29442,
+   "items": 225,
+   "matched": 45,
+   "notes": [
+    "Histórico ignorado: a página \"Smartwatch Samsung Galaxy Watch4 BT SM-R870N 44,0 mm GPS\" mistura modelos",
+    "Histórico ignorado: a página \"Smartwatch Samsung Galaxy Watch4 BT SM-R860N 40,0 mm GPS\" mistura modelos"
+   ],
+   "consecutiveFailures": 0
+  },
+  {
+   "source": "promobit",
+   "status": "ok",
+   "lastRunAt": "2026-11-30T01:32:43.824Z",
+   "lastOkAt": "2026-11-30T01:32:43.824Z",
+   "durationMs": 12149,
+   "items": 33,
+   "matched": 20,
+   "consecutiveFailures": 0
+  },
+  {
+   "source": "pelando",
+   "status": "bloqueado",
+   "lastRunAt": "2026-11-30T01:32:43.824Z",
+   "durationMs": 553,
+   "items": 0,
+   "matched": 0,
+   "error": "www.pelando.com.br respondeu 403",
+   "consecutiveFailures": 8372
+  }
+ ]
+}
